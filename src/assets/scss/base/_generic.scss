@@ -2,7 +2,7 @@
  * Generic
  */
 html {
-  font-size: $typographic-root-font-size;
+  font-size: 100%;
 }
 
 body {
@@ -74,7 +74,7 @@ img {
   border: 0;
   max-width: 100%;
   display: block;
-  margin: inherit auto;
+  margin: 0 auto;
 }
 
 hr {

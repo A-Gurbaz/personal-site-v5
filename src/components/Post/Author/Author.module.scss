@@ -1,7 +1,7 @@
 @import '../../../assets/scss/variables';
 @import '../../../assets/scss/mixins';
 
-.author {
+.post-author {
   border-top: 1px solid $color-gray-border;
   max-width: $layout-post-width;
   padding-top: 20px;
@@ -18,7 +18,7 @@
 }
 
 @include breakpoint-sm {
-  .author {
+  .post-author {
     margin-left: auto;
     margin-right: auto;
   }

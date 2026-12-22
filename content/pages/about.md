@@ -18,4 +18,4 @@ socialImage:
 
 
 ---
-_This website runs on [GatsbyJS](https://www.gatsbyjs.com/). I use the [starter-lumen template](https://www.gatsbyjs.com/starters/alxshelepenok/gatsby-starter-lumen/)._
+_This website was originally built with [GatsbyJS](https://www.gatsbyjs.com/). I used the [starter-lumen template](https://www.gatsbyjs.com/starters/alxshelepenok/gatsby-starter-lumen/)._

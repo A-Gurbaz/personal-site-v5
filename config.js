@@ -1,6 +1,4 @@
-'use strict';
-
-module.exports = {
+export default {
   url: 'https://yoavmorami.com',
   pathPrefix: '/',
   title: 'Yoav\'s Corner',
@@ -8,7 +6,6 @@ module.exports = {
   copyright: '© All rights reserved.',
   disqusShortname: '',
   postsPerPage: 4,
-  googleAnalyticsId: 'G-Z1F3QZNMXJ',
   useKatex: false,
   menu: [
     {

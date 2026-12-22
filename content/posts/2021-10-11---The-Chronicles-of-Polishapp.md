@@ -164,7 +164,7 @@ This is the log of events, unfiltered and presented in reverse chronological ord
 #### Thu, April 22, 2021
 - Polish is now on GitHub: https://github.com/basil88/polishapp/
 - We get initial analytics from the Chrome store (which comes in two days delay). 6 Installs! 
-![Polish Chrome store installations](/media/polishChrome StoreInstallations.jpeg)
+![Polish Chrome store installations](/media/polishChrome%20StoreInstallations.jpeg)
 
 #### Wed, April 21, 2021
 - We wake up to 20+ upvotes and some more positive reactions on Reddit. I'm getting DMs now too.

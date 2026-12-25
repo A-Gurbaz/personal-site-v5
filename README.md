@@ -49,3 +49,32 @@ For each case study, explain the problem, what you personally did and how you me
 ChatGPT Sites hosts the live website. GitHub changes require a separate deployment. Build from a clean checkout and serve the contents of `dist/` at the domain root. Keep existing article slugs to preserve incoming links.
 
 The design is adapted from Gatsby Starter Lumen. See [LICENSE](LICENSE) for the original theme license.
+
+## Compare a release
+
+Keep https://yoavmorami.com as the canonical origin. Both HTTPS hosts should
+reach the same pages. Check the final URL and content on both after release.
+Domain mappings and redirects are managed separately from this static build.
+
+Set `SITES_ROOT` to the absolute path of a separate Sites checkout. From the reviewed GitHub checkout, run
+
+```sh
+node scripts/check-sync.mjs . "$SITES_ROOT" --source-only
+```
+
+This read-only check compares the build script, configuration, package files,
+content, theme and static assets. It excludes hosting settings and repository
+administration files. Update the input list if the build gains new inputs.
+Investigate any differences before copying files. After applying reviewed
+changes, use fresh directories without prior dist output and run
+
+```sh
+npm ci && npm run build &&
+  (cd "$SITES_ROOT" && npm ci && npm run build) &&
+  node scripts/check-sync.mjs . "$SITES_ROOT"
+```
+
+The final check requires identical source and output paths and bytes, and
+checks canonical, Open Graph, sitemap and feed URLs. A nonzero exit blocks
+release. The check has no publishing or Git write access requirements.
+Run the comparison tests with `node --test scripts/check-sync.test.mjs`.

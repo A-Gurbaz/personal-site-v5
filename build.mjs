@@ -65,6 +65,7 @@ function publish(route,title,body,{description=subtitle,socialImage,post=false}=
 <title>${label}</title>
 <meta name="description" content="${esc(description)}">
 <meta property="og:site_name" content="${esc(siteName)}">
+<meta property="og:url" content="${url+route}">
 <meta property="og:title" content="${label}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="${post?'article':'website'}">
@@ -72,7 +73,7 @@ function publish(route,title,body,{description=subtitle,socialImage,post=false}=
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="${photo}">
 <link rel="canonical" href="${url+route}">
-<link rel="alternate" type="application/rss+xml" title="${esc(siteName)}" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="${esc(siteName)}" href="${url}/rss.xml">
 <link rel="icon" href="${author.photo}">
 <link rel="stylesheet" href="/site.css">
 </head><body><div class="layout${post?'':' columns'}">${body}</div></body></html>`);
